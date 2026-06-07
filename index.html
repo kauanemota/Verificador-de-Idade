@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,, initial-scale=1.0">
+    <link rel="shortcut icon" href="imagens/favicon-romã.png" type="image/x-icon">
+    <title>Verificador de Idade</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header>
+        <h1>Verificador de Idade</h1>
+    </header>
+    <section>
+        <div>
+            <p>Ano de Nascimento:
+                <input type="number" name="txtano" id="txtano" min="0">
+            </p>
+            <p>Sexo:
+                <input type="radio" name="radsex" id="mas">
+                <label for="mas">Masculino</label>
+                <input type="radio" name="radsex" id="fem" checked>
+                <label for="fem">Femenino</label>
+            </p>
+            <p>
+                <input type="button" value="Verificar" onclick="verificar()">
+            </p>
+        </div>
+        <div id="res">
+            Preencha os dados encima para ver o resultado!
+        </div>
+    </section> 
+
+    <footer>
+        <p>Por Kauane Mota</p>
+    </footer>
+    <script src="modelo2.js"></script>
+
+    <!--O name precisa ficar igual ou lá no input, pois senão vai dar problema e os dois vão
+    ficar marcados, então por isso não podemos selecionar por ID e nem por SELETOR -->
+</body>
+</html>
