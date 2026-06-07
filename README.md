@@ -30,7 +30,7 @@
 <p>Projeto desenvolvido durante os estudos de JavaScript com o objetivo de praticar lógica de programação, manipulação do DOM e interação entre HTML, CSS e JavaScript.</p>
 
 ## Projeto Online
-<a href="https://kauanemota.github.io/Local-Tur-stico/">Acesse o projeto</a>
+<a href="https://kauanemota.github.io/Verificador-de-Idade/">Acesse o projeto</a>
 
 ## 👩‍💻 Autor
 
